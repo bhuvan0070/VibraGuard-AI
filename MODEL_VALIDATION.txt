@@ -1,0 +1,14 @@
+VibraGuard AI — Validation Notes
+
+The Random Forest is trained on physics-informed synthetic vibration recordings.
+The model is not claimed to have certified industrial accuracy.
+
+The application deliberately uses a second engineering evidence layer:
+- signed-axis FFT for 1X/2X/3X rotational diagnosis
+- RPM-adjusted BPFO/BPFI/BSF/FTF envelope evidence
+- kurtosis and crest factor for impulsive behaviour
+- temperature and RPM as operating context
+
+A bearing component is not declared from a single strongest envelope peak. The fundamental bearing frequency must have strong evidence and the vibration must show impact-like behaviour.
+
+For a real deployment, train and validate on measured machine data with known bearing geometry, machine type, mounting, sensor position and operating conditions.
